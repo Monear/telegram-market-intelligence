@@ -1,0 +1,283 @@
+{
+  "match_index": 572109,
+  "match_message": {
+    "id": "message580088",
+    "from": "",
+    "text": "if you wanna bounce it off a real server somewhere... tailscale can export to a public IP, I think?",
+    "date": "17:31",
+    "title": "",
+    "date_title": "05.01.2025 17:31:55 UTC+07:00",
+    "source_file": "messages569.html"
+  },
+  "context_messages": [
+    {
+      "id": "message580078",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580079",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580080",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580081",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580082",
+      "from": "",
+      "text": "Tried a telegram call yesterday and it failed spectacularly",
+      "date": "17:22",
+      "title": "",
+      "date_title": "05.01.2025 17:22:21 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580083",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580084",
+      "from": "",
+      "text": "IP webcam might be useful",
+      "date": "17:29",
+      "title": "",
+      "date_title": "05.01.2025 17:29:36 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580085",
+      "from": "",
+      "text": "you'd need to port tunnel a port on your firewall through to it",
+      "date": "17:29",
+      "title": "",
+      "date_title": "05.01.2025 17:29:51 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580086",
+      "from": "",
+      "text": "and then the other user goes to http://yourhomeipaddress:whateverport/",
+      "date": "17:30",
+      "title": "",
+      "date_title": "05.01.2025 17:30:14 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580087",
+      "from": "",
+      "text": "this is not a hugely user-friendly answer designed for people who want click and go convenience!",
+      "date": "17:30",
+      "title": "",
+      "date_title": "05.01.2025 17:30:36 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580088",
+      "from": "",
+      "text": "if you wanna bounce it off a real server somewhere... tailscale can export to a public IP, I think?",
+      "date": "17:31",
+      "title": "",
+      "date_title": "05.01.2025 17:31:55 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580089",
+      "from": "",
+      "text": "(I assume you're using tailscale since you're in this channel :))",
+      "date": "17:32",
+      "title": "",
+      "date_title": "05.01.2025 17:32:14 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580090",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580091",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580092",
+      "from": "",
+      "text": "",
+      "date": "17:37",
+      "title": "",
+      "date_title": "05.01.2025 17:37:03 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580093",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580094",
+      "from": "",
+      "text": "Thats the most ad-hoc low effort solution i can offer",
+      "date": "17:53",
+      "title": "",
+      "date_title": "05.01.2025 17:53:26 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580095",
+      "from": "",
+      "text": "A few tips and considerationshttps://docs.vdo.ninja/platform-specific-issues/android",
+      "date": "17:58",
+      "title": "",
+      "date_title": "05.01.2025 17:58:20 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580096",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580097",
+      "from": "",
+      "text": "I don't know if you can stream unlistedly though :)",
+      "date": "18:30",
+      "title": "",
+      "date_title": "05.01.2025 18:30:49 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580098",
+      "from": "",
+      "text": "I feel like \"here is a public video of the kid's bedroom\" is justifiably a nono :)",
+      "date": "18:31",
+      "title": "",
+      "date_title": "05.01.2025 18:31:08 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580099",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580100",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580101",
+      "from": "",
+      "text": "Responses on mastodon will make me look more popularishhttps://fosstodon.org/@marcusgreen/113704556747115493",
+      "date": "19:20",
+      "title": "",
+      "date_title": "05.01.2025 19:20:01 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580102",
+      "from": "",
+      "text": "The email about the .net one said it would be £19.84 and but was £25 in the end due to tax/commission/centre parting or something",
+      "date": "19:23",
+      "title": "",
+      "date_title": "05.01.2025 19:23:38 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580103",
+      "from": "",
+      "text": "So theco.ukone is listed as £12.00 but i guess the charge will be £15 ish",
+      "date": "19:24",
+      "title": "",
+      "date_title": "05.01.2025 19:24:18 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580104",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580105",
+      "from": "",
+      "text": "And I'd recommend avoiding gandi for other reasons (been bought by PE firm recently, so will probably degrade rapidly)",
+      "date": "19:26",
+      "title": "",
+      "date_title": "05.01.2025 19:26:32 UTC+07:00",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580106",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580107",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    },
+    {
+      "id": "message580108",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages569.html"
+    }
+  ],
+  "context_start_index": 572099,
+  "context_end_index": 572130,
+  "messages_before": 10,
+  "messages_after": 20,
+  "total_messages_in_context": 31
+}

@@ -1,0 +1,276 @@
+{
+  "match_index": 602806,
+  "match_message": {
+    "id": "message610687",
+    "from": "",
+    "text": "tho i didn't expect system-manager to touch/etc— if i understood you correctly@wimpressdo you use tailscale with system-manager or did just apt/snap it?",
+    "date": "22:11",
+    "title": "",
+    "date_title": "23.10.2025 22:11:36 UTC+07:00",
+    "source_file": "messages599.html"
+  },
+  "context_messages": [
+    {
+      "id": "message610677",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610678",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610679",
+      "from": "",
+      "text": "@wimpresshow does it cope with multi monitor set-ups?Does it treat the whole desktop as one display, or will things snap to edges of each monitor?And is there support for virtual desktops?I may be jumping the gun if things are still in the \"early\" stages of development.",
+      "date": "21:13",
+      "title": "",
+      "date_title": "23.10.2025 21:13:46 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610680",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610681",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610682",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610683",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610684",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610685",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610686",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610687",
+      "from": "",
+      "text": "tho i didn't expect system-manager to touch/etc— if i understood you correctly@wimpressdo you use tailscale with system-manager or did just apt/snap it?",
+      "date": "22:11",
+      "title": "",
+      "date_title": "23.10.2025 22:11:36 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610688",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610689",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610690",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610691",
+      "from": "",
+      "text": "Very annoying that there's no vanilla android app though.",
+      "date": "22:44",
+      "title": "",
+      "date_title": "23.10.2025 22:44:04 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610692",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610693",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610694",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610695",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610696",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610697",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610698",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610699",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610700",
+      "from": "",
+      "text": "all my dreams are answered!",
+      "date": "22:46",
+      "title": "",
+      "date_title": "23.10.2025 22:46:53 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610701",
+      "from": "",
+      "text": "I can do all the sidequests!",
+      "date": "22:46",
+      "title": "",
+      "date_title": "23.10.2025 22:46:56 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610702",
+      "from": "",
+      "text": "result!",
+      "date": "22:46",
+      "title": "",
+      "date_title": "23.10.2025 22:46:59 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610703",
+      "from": "",
+      "text": "strong tips, chaps, thank you a lot :)",
+      "date": "22:47",
+      "title": "",
+      "date_title": "23.10.2025 22:47:11 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610704",
+      "from": "",
+      "text": "that's my sunday evening sorted then :)",
+      "date": "22:47",
+      "title": "",
+      "date_title": "23.10.2025 22:47:21 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610705",
+      "from": "",
+      "text": "(adds star to the game)",
+      "date": "22:47",
+      "title": "",
+      "date_title": "23.10.2025 22:47:34 UTC+07:00",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610706",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    },
+    {
+      "id": "message610707",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages599.html"
+    }
+  ],
+  "context_start_index": 602796,
+  "context_end_index": 602827,
+  "messages_before": 10,
+  "messages_after": 20,
+  "total_messages_in_context": 31
+}

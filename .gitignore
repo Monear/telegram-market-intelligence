@@ -1,0 +1,26 @@
+# Telegram message exports (user data - do not commit)
+downloaded_messages/
+
+# Search results (keep examples/ folder for demos)
+networking_search_results/
+tailscale_search_results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Analysis output (user-specific data)
+analysis_report.json
+
+# Stickers and media
+stickers/
+
+# System files
+.DS_Store
+*.swp
+*.swo
+.claude-code/
+
+# Keep examples folder
+!examples/

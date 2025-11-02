@@ -1,0 +1,279 @@
+{
+  "match_index": 556927,
+  "match_message": {
+    "id": "message564923",
+    "from": "",
+    "text": "Anybody used KTailctl with TailScale?I'm looking for a desktop TailScale client that will let me pick an exit node. This app might do it, but it's only available as a FlatPak?",
+    "date": "22:46",
+    "title": "",
+    "date_title": "13.09.2024 22:46:23 UTC+07:00",
+    "source_file": "messages554.html"
+  },
+  "context_messages": [
+    {
+      "id": "message564913",
+      "from": "",
+      "text": "in the end chatGPT told me the answer with a config file setting",
+      "date": "22:30",
+      "title": "",
+      "date_title": "13.09.2024 22:30:33 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564914",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564915",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564916",
+      "from": "",
+      "text": "I'm still getting occasional log messages, but I would have to blacklist the driver. At least they are down in ifconfig now. Nm kept bringing them up despite being deleted and deactivated",
+      "date": "22:32",
+      "title": "",
+      "date_title": "13.09.2024 22:32:34 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564917",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564918",
+      "from": "",
+      "text": "Let me adorn myself with adequate protection for the impending \"event\":",
+      "date": "22:33",
+      "title": "",
+      "date_title": "13.09.2024 22:33:35 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564919",
+      "from": "",
+      "text": "",
+      "date": "22:33",
+      "title": "",
+      "date_title": "13.09.2024 22:33:37 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564920",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564921",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564922",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564923",
+      "from": "",
+      "text": "Anybody used KTailctl with TailScale?I'm looking for a desktop TailScale client that will let me pick an exit node. This app might do it, but it's only available as a FlatPak?",
+      "date": "22:46",
+      "title": "",
+      "date_title": "13.09.2024 22:46:23 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564924",
+      "from": "",
+      "text": "Trayscale has a go binary. Lets give that one a go",
+      "date": "22:49",
+      "title": "",
+      "date_title": "13.09.2024 22:49:48 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564925",
+      "from": "",
+      "text": "Didn't install, bah",
+      "date": "23:00",
+      "title": "",
+      "date_title": "13.09.2024 23:00:28 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564926",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564927",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564928",
+      "from": "",
+      "text": "/shrug",
+      "date": "23:11",
+      "title": "",
+      "date_title": "13.09.2024 23:11:51 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564929",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564930",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564931",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564932",
+      "from": "",
+      "text": "not fail, but pull in deps",
+      "date": "23:12",
+      "title": "",
+      "date_title": "13.09.2024 23:12:44 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564933",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564934",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564935",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564936",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564937",
+      "from": "",
+      "text": "",
+      "date": "23:14",
+      "title": "",
+      "date_title": "13.09.2024 23:14:14 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564938",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564939",
+      "from": "",
+      "text": "Looking on the bright side - only 1.75 hours until cocktails!",
+      "date": "23:15",
+      "title": "",
+      "date_title": "13.09.2024 23:15:44 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564940",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564941",
+      "from": "",
+      "text": "geeteekay",
+      "date": "23:16",
+      "title": "",
+      "date_title": "13.09.2024 23:16:11 UTC+07:00",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564942",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    },
+    {
+      "id": "message564943",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages554.html"
+    }
+  ],
+  "context_start_index": 556917,
+  "context_end_index": 556948,
+  "messages_before": 10,
+  "messages_after": 20,
+  "total_messages_in_context": 31
+}
