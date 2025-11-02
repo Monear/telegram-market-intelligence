@@ -1,8 +1,8 @@
-# Telegram Message Analyzer - AI-Powered GTM Intelligence
+# Telegram Market Intelligence
 
-> Extract competitive intelligence, sentiment analysis, and GTM strategy from community conversations using Claude Code agents.
+> AI-powered GTM intelligence system that extracts competitive insights, market positioning, and customer research from community conversations.
 
-An AI-powered system that transforms Telegram chat exports into actionable GTM insights. Built with Claude Code's agent framework to automate market research and competitive analysis.
+Transforms Telegram chat exports into actionable GTM strategy using Claude Code's multi-agent framework. Built specifically to demonstrate AI-powered market research automation for the [Tailscale AI GTM Engineer position](https://job-boards.greenhouse.io/tailscale/jobs/4607870005).
 
 ## Why This Matters
 
@@ -319,19 +319,51 @@ def your_custom_analysis(self) -> Dict:
     return results
 ```
 
-## Tailscale GTM Engineer Relevance
+## Relevance to Tailscale AI GTM Engineer Role
 
-This project demonstrates core skills from the AI GTM Engineer role:
+This project directly addresses key requirements from the [job posting](https://job-boards.greenhouse.io/tailscale/jobs/4607870005):
 
-✅ **AI-powered workflow automation** (5-agent system)
-✅ **GTM process automation** (market research → strategy in minutes)
-✅ **LLM integration** (Claude Code agents with specialized skills)
-✅ **Data-driven insights** (evidence-based recommendations)
-✅ **Cross-functional thinking** (engineering + marketing mindset)
-✅ **Rapid prototyping** (agent-based vs rigid scripts)
-✅ **Systems thinking** (multi-step workflow orchestration)
+### Job Requirement → Project Demonstration
 
-**Real Application:** Already used to analyze Tailscale community discussions and generate actionable GTM insights (see `/examples/tailscale`).
+**"Prototype and launch AI-powered workflows to improve speed, personalization, and targeting"**
+→ ✅ Built 5-agent system that transforms 2,000+ messages into GTM strategy in minutes (vs days of manual research)
+
+**"Partner with leads to prioritize and run high-impact growth experiments"**
+→ ✅ System generates testable hypotheses: ICP segments, messaging variations, channel priorities based on real user data
+
+**"Automate repetitive GTM processes"**
+→ ✅ Automated market research workflow: message collection → search → sentiment analysis → competitive intel → GTM recommendations
+
+**"Use APIs, webhooks, and LLMs to connect systems"**
+→ ✅ Integrated Python data processing, Claude Code agents (LLMs), and structured JSON output for downstream systems
+
+**"Drive innovation in marketing technology"**
+→ ✅ Novel approach: community conversations as primary research source vs traditional surveys/focus groups
+
+### Technical Skills Match
+
+- ✅ **Multi-agent orchestration** - 5 specialized skills working together
+- ✅ **LLM integration** - Claude Code agents with sophisticated prompt engineering
+- ✅ **Data-driven insights** - Evidence-based recommendations with quotes and timestamps
+- ✅ **Cross-functional thinking** - Bridges engineering (Python, agents, data) and marketing (GTM strategy, positioning)
+- ✅ **Rapid prototyping** - Agent-based system adaptable to any community data source
+
+### Real-World Proof: Tailscale Analysis
+
+**Already analyzed Tailscale's competitive landscape** (see `/examples/tailscale/`):
+- 2,219 networking discussions from Linux community Telegram (2021-2024)
+- 22 Tailscale mentions with competitive context (WireGuard, ZeroTier)
+- Generated 3 ICP segments with specific pain points
+- Identified positioning opportunities and content themes
+- Created actionable 30/60/90 day GTM plan
+
+**Key findings:**
+- Tailscale has 40% the mindshare of WireGuard but nearly equal to ZeroTier
+- Exit node selection is key driver for desktop adoption
+- "Zero-configuration" positioning opportunity vs WireGuard complexity
+- Community channel strategy recommendations (r/selfhosted, Linux podcasts)
+
+This demonstrates **immediate applicability to Tailscale's GTM operations** - the system already understands your market, competitors, and customer segments.
 
 ## Documentation
 
@@ -349,8 +381,8 @@ This project demonstrates core skills from the AI GTM Engineer role:
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/telegram_analyzer.git
-cd telegram_analyzer
+git clone https://github.com/yourusername/telegram-market-intelligence.git
+cd telegram-market-intelligence
 
 # Create data directory for your exports
 mkdir -p data/downloaded_messages

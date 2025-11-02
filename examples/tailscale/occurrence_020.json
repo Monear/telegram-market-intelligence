@@ -1,274 +1,273 @@
 {
-  "match_index": 592515,
+  "match_index": 598156,
   "match_message": {
-    "id": "message600454",
+    "id": "message606074",
     "from": "",
-    "text": "https://tailscale.com/kb/1566/terms-and-conditions-changes?utm_medium=email&_hsenc=p2ANqtz--wCkJtO4_FiJoIf8c1oDPylIF_m0YnVga_xlCeRsqgAZrlaCj3CGE6cNktdpgn54kGYI_9xlBPcn3tx8KRFrGqmbK5kQ&_hsmi=369233069&utm_content=369233069&utm_source=hs_email",
-    "date": "03:38",
+    "text": "@popeydcon the matter of forgejo and hosting stuff inside tailscale. I have purchased a cheap domain. Set your domain A record to the tailscale machine ip address and then use cloudflare dns challange for certificates. That way you have the flexibilty of a reverse proxy and valid cert inside tailscale without doing raindance every once in a while to install self signed certs on devices",
+    "date": "15:36",
     "title": "",
-    "date_title": "01.07.2025 03:38:37 UTC+07:00",
-    "source_file": "messages589.html"
+    "date_title": "22.08.2025 15:36:46 UTC+07:00",
+    "source_file": "messages595.html"
   },
   "context_messages": [
     {
-      "id": "message600445",
-      "from": "",
-      "text": "Also: ArcVenture!",
-      "date": "22:07",
-      "title": "",
-      "date_title": "30.06.2025 22:07:44 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600446",
-      "from": "",
-      "text": "...which i also have somewhere, but I can't remember if it's the Egypt one or not",
-      "date": "22:09",
-      "title": "",
-      "date_title": "30.06.2025 22:09:13 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message-3945",
+      "id": "message606064",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600447",
+      "id": "message606065",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600448",
+      "id": "message606066",
+      "from": "",
+      "text": "",
+      "date": "07:07",
+      "title": "",
+      "date_title": "22.08.2025 07:07:34 UTC+07:00",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606067",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600449",
+      "id": "message606068",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600450",
+      "id": "message606069",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600451",
+      "id": "message606070",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600452",
+      "id": "message606071",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600453",
+      "id": "message606072",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600454",
-      "from": "",
-      "text": "https://tailscale.com/kb/1566/terms-and-conditions-changes?utm_medium=email&_hsenc=p2ANqtz--wCkJtO4_FiJoIf8c1oDPylIF_m0YnVga_xlCeRsqgAZrlaCj3CGE6cNktdpgn54kGYI_9xlBPcn3tx8KRFrGqmbK5kQ&_hsmi=369233069&utm_content=369233069&utm_source=hs_email",
-      "date": "03:38",
-      "title": "",
-      "date_title": "01.07.2025 03:38:37 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600455",
+      "id": "message606073",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600456",
+      "id": "message606074",
+      "from": "",
+      "text": "@popeydcon the matter of forgejo and hosting stuff inside tailscale. I have purchased a cheap domain. Set your domain A record to the tailscale machine ip address and then use cloudflare dns challange for certificates. That way you have the flexibilty of a reverse proxy and valid cert inside tailscale without doing raindance every once in a while to install self signed certs on devices",
+      "date": "15:36",
+      "title": "",
+      "date_title": "22.08.2025 15:36:46 UTC+07:00",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606075",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600457",
+      "id": "message606076",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600458",
-      "from": "",
-      "text": "https://com.ohio.gov/divisions-and-programs/liquor-control/local-government-resources/designated-outdoor-refreshment-areas-dora",
-      "date": "04:00",
-      "title": "",
-      "date_title": "01.07.2025 04:00:32 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600459",
-      "from": "",
-      "text": "Oh, EU Digital Operational Resilience Act.  That makes more sense.",
-      "date": "04:01",
-      "title": "",
-      "date_title": "01.07.2025 04:01:39 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600460",
+      "id": "message606077",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600461",
+      "id": "message606078",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600462",
+      "id": "message606079",
+      "from": "",
+      "text": "😂 And yes indeed, rolling into dodgy places to get myself some gaviscon advance and pork scratchings I am 😂🙂",
+      "date": "17:02",
+      "title": "",
+      "date_title": "22.08.2025 17:02:35 UTC+07:00",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606080",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600463",
+      "id": "message606081",
+      "from": "",
+      "text": "",
+      "date": "17:13",
+      "title": "",
+      "date_title": "22.08.2025 17:13:56 UTC+07:00",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606082",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600464",
+      "id": "message606083",
+      "from": "",
+      "text": "Yumyums too 😛",
+      "date": "17:14",
+      "title": "",
+      "date_title": "22.08.2025 17:14:21 UTC+07:00",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606084",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600465",
+      "id": "message606085",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600466",
+      "id": "message606086",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600467",
+      "id": "message606087",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600468",
-      "from": "",
-      "text": "(I was tempted to put obligatory as God intended but it was too much in my pretended against-evolution rant 😁)",
-      "date": "13:47",
-      "title": "",
-      "date_title": "01.07.2025 13:47:31 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600469",
+      "id": "message606088",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600470",
-      "from": "",
-      "text": "I'm just going to keep taking this conversation seriously because it's early and I'm waiting for the caffeine to activate",
-      "date": "13:48",
-      "title": "",
-      "date_title": "01.07.2025 13:48:15 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600471",
+      "id": "message606089",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600472",
+      "id": "message606090",
+      "from": "",
+      "text": "One of those beach huts is up for £45k 🤪",
+      "date": "17:23",
+      "title": "",
+      "date_title": "22.08.2025 17:23:47 UTC+07:00",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606091",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
     },
     {
-      "id": "message600473",
-      "from": "",
-      "text": "I haven't been keeping up",
-      "date": "13:49",
-      "title": "",
-      "date_title": "01.07.2025 13:49:32 UTC+07:00",
-      "source_file": "messages589.html"
-    },
-    {
-      "id": "message600474",
+      "id": "message606092",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages589.html"
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606093",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages595.html"
+    },
+    {
+      "id": "message606094",
+      "from": "",
+      "text": "That makes a bit more sense",
+      "date": "17:41",
+      "title": "",
+      "date_title": "22.08.2025 17:41:32 UTC+07:00",
+      "source_file": "messages595.html"
     }
   ],
-  "context_start_index": 592505,
-  "context_end_index": 592536,
+  "context_start_index": 598146,
+  "context_end_index": 598177,
   "messages_before": 10,
   "messages_after": 20,
   "total_messages_in_context": 31

@@ -1,277 +1,277 @@
 {
-  "match_index": 538902,
+  "match_index": 578179,
   "match_message": {
-    "id": "message546931",
+    "id": "message586138",
     "from": "",
-    "text": "Maybe it's time to look at tailscale",
-    "date": "07:14",
+    "text": "I like use this as Tailscale clients are available for pretty much everything - including TrueNAS - so I don't have to mess with much to get going.",
+    "date": "16:30",
     "title": "",
-    "date_title": "27.04.2024 07:14:40 UTC+07:00",
-    "source_file": "messages536.html"
+    "date_title": "27.02.2025 16:30:24 UTC+07:00",
+    "source_file": "messages575.html"
   },
   "context_messages": [
     {
-      "id": "message546921",
+      "id": "message586128",
+      "from": "",
+      "text": "",
+      "date": "15:27",
+      "title": "",
+      "date_title": "27.02.2025 15:27:35 UTC+07:00",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586129",
+      "from": "",
+      "text": "I might have done a bit too much censoring in those!",
+      "date": "15:28",
+      "title": "",
+      "date_title": "27.02.2025 15:28:11 UTC+07:00",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586130",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546922",
-      "from": "",
-      "text": "This is also some excellent musings on the themes of the show -https://www.youtube.com/watch?v=mz-Mq6gkZwM",
-      "date": "05:23",
-      "title": "",
-      "date_title": "27.04.2024 05:23:22 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546923",
+      "id": "message586131",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546924",
+      "id": "message586132",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546925",
-      "from": "",
-      "text": "",
-      "date": "05:56",
-      "title": "",
-      "date_title": "27.04.2024 05:56:56 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546926",
-      "from": "",
-      "text": "",
-      "date": "05:58",
-      "title": "",
-      "date_title": "27.04.2024 05:58:25 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546927",
-      "from": "",
-      "text": "",
-      "date": "05:59",
-      "title": "",
-      "date_title": "27.04.2024 05:59:12 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546928",
-      "from": "",
-      "text": "Right, I've caught up on the banther",
-      "date": "06:02",
-      "title": "",
-      "date_title": "27.04.2024 06:02:24 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546929",
+      "id": "message586133",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546930",
+      "id": "message586134",
+      "from": "",
+      "text": "So any forks or unbranded builds presumably shouldn't be affected",
+      "date": "16:01",
+      "title": "",
+      "date_title": "27.02.2025 16:01:25 UTC+07:00",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586135",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546931",
+      "id": "message586136",
       "from": "",
-      "text": "Maybe it's time to look at tailscale",
-      "date": "07:14",
+      "text": "To be honest though, reading the terms doesn't give me the heebie jeebies",
+      "date": "16:21",
       "title": "",
-      "date_title": "27.04.2024 07:14:40 UTC+07:00",
-      "source_file": "messages536.html"
+      "date_title": "27.02.2025 16:21:22 UTC+07:00",
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546932",
-      "from": "",
-      "text": "",
-      "date": "",
-      "title": "",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546933",
+      "id": "message586137",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546934",
+      "id": "message586138",
+      "from": "",
+      "text": "I like use this as Tailscale clients are available for pretty much everything - including TrueNAS - so I don't have to mess with much to get going.",
+      "date": "16:30",
+      "title": "",
+      "date_title": "27.02.2025 16:30:24 UTC+07:00",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586139",
+      "from": "",
+      "text": "Note that I haven’t tried all vpn systems to know what is “best”",
+      "date": "16:37",
+      "title": "",
+      "date_title": "27.02.2025 16:37:12 UTC+07:00",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586140",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546935",
+      "id": "message586141",
       "from": "",
-      "text": "Or. Does anyone have any experience with fullsized folding portable keyboads?",
-      "date": "12:15",
+      "text": "I don't know whether people have made the distinction between using the nav bar for searches and the mozilla account which stores/syncs bookmarks etc...",
+      "date": "17:01",
       "title": "",
-      "date_title": "27.04.2024 12:15:26 UTC+07:00",
-      "source_file": "messages536.html"
+      "date_title": "27.02.2025 17:01:01 UTC+07:00",
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546937",
+      "id": "message586142",
       "from": "",
-      "text": "",
-      "date": "",
+      "text": "I suspect not",
+      "date": "17:01",
       "title": "",
-      "source_file": "messages536.html"
+      "date_title": "27.02.2025 17:01:08 UTC+07:00",
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546938",
-      "from": "",
-      "text": "",
-      "date": "",
-      "title": "",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546939",
-      "from": "",
-      "text": "Looks like \"write a blog\" won the poll. Not sure what to write.",
-      "date": "14:57",
-      "title": "",
-      "date_title": "27.04.2024 14:57:44 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546940",
+      "id": "message586143",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546941",
+      "id": "message586144",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546942",
+      "id": "message586145",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546943",
+      "id": "message586146",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546944",
+      "id": "message586147",
       "from": "",
       "text": "",
-      "date": "15:16",
+      "date": "17:05",
       "title": "",
-      "date_title": "27.04.2024 15:16:49 UTC+07:00",
-      "source_file": "messages536.html"
+      "date_title": "27.02.2025 17:05:42 UTC+07:00",
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546945",
-      "from": "",
-      "text": "",
-      "date": "",
-      "title": "",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546946",
+      "id": "message586148",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546947",
+      "id": "message586149",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546948",
+      "id": "message586150",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546949",
-      "from": "",
-      "text": "Time to head home!",
-      "date": "16:51",
-      "title": "",
-      "date_title": "27.04.2024 16:51:36 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546950",
+      "id": "message586151",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
     },
     {
-      "id": "message546951",
-      "from": "",
-      "text": "Oh man I didn’t know how well cheese and vodka went together 😭😭😭 And that Canadian gin I’ve bought too 😂",
-      "date": "16:53",
-      "title": "",
-      "date_title": "27.04.2024 16:53:47 UTC+07:00",
-      "source_file": "messages536.html"
-    },
-    {
-      "id": "message546952",
+      "id": "message586152",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages536.html"
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586153",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586154",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586155",
+      "from": "",
+      "text": "95. Holy moo. In my mind he was still in his 70s.",
+      "date": "17:10",
+      "title": "",
+      "date_title": "27.02.2025 17:10:57 UTC+07:00",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586156",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586157",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages575.html"
+    },
+    {
+      "id": "message586158",
+      "from": "",
+      "text": "That one is more surprising",
+      "date": "17:27",
+      "title": "",
+      "date_title": "27.02.2025 17:27:27 UTC+07:00",
+      "source_file": "messages575.html"
     }
   ],
-  "context_start_index": 538892,
-  "context_end_index": 538923,
+  "context_start_index": 578169,
+  "context_end_index": 578200,
   "messages_before": 10,
   "messages_after": 20,
   "total_messages_in_context": 31

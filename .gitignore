@@ -4,6 +4,12 @@ data/networking_search_results/
 data/tailscale_search_results/
 data/*.json
 
+# Generated search results (root level)
+networking_search_results/
+tailscale_search_results/
+analysis_report.json
+stickers/
+
 # Keep data/ directory structure
 !data/
 !data/README.md

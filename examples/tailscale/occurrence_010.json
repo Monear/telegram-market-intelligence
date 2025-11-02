@@ -1,278 +1,275 @@
 {
-  "match_index": 556927,
+  "match_index": 592355,
   "match_message": {
-    "id": "message564923",
+    "id": "message600295",
     "from": "",
-    "text": "Anybody used KTailctl with TailScale?I'm looking for a desktop TailScale client that will let me pick an exit node. This app might do it, but it's only available as a FlatPak?",
-    "date": "22:46",
+    "text": "Would mean setting them up with tailscale - and thus also supporting that.",
+    "date": "16:33",
     "title": "",
-    "date_title": "13.09.2024 22:46:23 UTC+07:00",
-    "source_file": "messages554.html"
+    "date_title": "30.06.2025 16:33:46 UTC+07:00",
+    "source_file": "messages589.html"
   },
   "context_messages": [
     {
-      "id": "message564913",
-      "from": "",
-      "text": "in the end chatGPT told me the answer with a config file setting",
-      "date": "22:30",
-      "title": "",
-      "date_title": "13.09.2024 22:30:33 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564914",
+      "id": "message600285",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564915",
+      "id": "message600286",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564916",
-      "from": "",
-      "text": "I'm still getting occasional log messages, but I would have to blacklist the driver. At least they are down in ifconfig now. Nm kept bringing them up despite being deleted and deactivated",
-      "date": "22:32",
-      "title": "",
-      "date_title": "13.09.2024 22:32:34 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564917",
+      "id": "message600287",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564918",
-      "from": "",
-      "text": "Let me adorn myself with adequate protection for the impending \"event\":",
-      "date": "22:33",
-      "title": "",
-      "date_title": "13.09.2024 22:33:35 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564919",
-      "from": "",
-      "text": "",
-      "date": "22:33",
-      "title": "",
-      "date_title": "13.09.2024 22:33:37 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564920",
+      "id": "message600288",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564921",
+      "id": "message600289",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564922",
+      "id": "message600290",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564923",
-      "from": "",
-      "text": "Anybody used KTailctl with TailScale?I'm looking for a desktop TailScale client that will let me pick an exit node. This app might do it, but it's only available as a FlatPak?",
-      "date": "22:46",
-      "title": "",
-      "date_title": "13.09.2024 22:46:23 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564924",
-      "from": "",
-      "text": "Trayscale has a go binary. Lets give that one a go",
-      "date": "22:49",
-      "title": "",
-      "date_title": "13.09.2024 22:49:48 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564925",
-      "from": "",
-      "text": "Didn't install, bah",
-      "date": "23:00",
-      "title": "",
-      "date_title": "13.09.2024 23:00:28 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564926",
+      "id": "message600291",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564927",
+      "id": "message600292",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564928",
-      "from": "",
-      "text": "/shrug",
-      "date": "23:11",
-      "title": "",
-      "date_title": "13.09.2024 23:11:51 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564929",
+      "id": "message600293",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564930",
+      "id": "message600294",
+      "from": "",
+      "text": "I'm happy to manage Nextcloud for my wife and I. Not so keen on ensuring up-time and access for my parents",
+      "date": "16:33",
+      "title": "",
+      "date_title": "30.06.2025 16:33:20 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600295",
+      "from": "",
+      "text": "Would mean setting them up with tailscale - and thus also supporting that.",
+      "date": "16:33",
+      "title": "",
+      "date_title": "30.06.2025 16:33:46 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600296",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564931",
+      "id": "message600297",
+      "from": "",
+      "text": "You don't self host Dropbox do you?",
+      "date": "16:34",
+      "title": "",
+      "date_title": "30.06.2025 16:34:44 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600298",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564932",
+      "id": "message600299",
       "from": "",
-      "text": "not fail, but pull in deps",
-      "date": "23:12",
+      "text": "Also don't pay for Dropbox",
+      "date": "16:34",
       "title": "",
-      "date_title": "13.09.2024 23:12:44 UTC+07:00",
-      "source_file": "messages554.html"
+      "date_title": "30.06.2025 16:34:59 UTC+07:00",
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564933",
-      "from": "",
-      "text": "",
-      "date": "",
-      "title": "",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564934",
+      "id": "message600300",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564935",
+      "id": "message600301",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564936",
+      "id": "message600302",
+      "from": "",
+      "text": "Not sure were this argument is leading though",
+      "date": "16:37",
+      "title": "",
+      "date_title": "30.06.2025 16:37:38 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600303",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564937",
+      "id": "message600304",
       "from": "",
       "text": "",
-      "date": "23:14",
+      "date": "16:38",
       "title": "",
-      "date_title": "13.09.2024 23:14:14 UTC+07:00",
-      "source_file": "messages554.html"
+      "date_title": "30.06.2025 16:38:42 UTC+07:00",
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564938",
-      "from": "",
-      "text": "",
-      "date": "",
-      "title": "",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564939",
-      "from": "",
-      "text": "Looking on the bright side - only 1.75 hours until cocktails!",
-      "date": "23:15",
-      "title": "",
-      "date_title": "13.09.2024 23:15:44 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564940",
+      "id": "message600305",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564941",
-      "from": "",
-      "text": "geeteekay",
-      "date": "23:16",
-      "title": "",
-      "date_title": "13.09.2024 23:16:11 UTC+07:00",
-      "source_file": "messages554.html"
-    },
-    {
-      "id": "message564942",
+      "id": "message600306",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
     },
     {
-      "id": "message564943",
+      "id": "message600307",
       "from": "",
       "text": "",
       "date": "",
       "title": "",
-      "source_file": "messages554.html"
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600308",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600309",
+      "from": "",
+      "text": "The best gift I have ever received (via Telegram)",
+      "date": "16:45",
+      "title": "",
+      "date_title": "30.06.2025 16:45:57 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600310",
+      "from": "",
+      "text": "I have been writing today's date as 1979 a lot today",
+      "date": "16:46",
+      "title": "",
+      "date_title": "30.06.2025 16:46:35 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600311",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600312",
+      "from": "",
+      "text": "It’s that time of year again when neckerchiefs are in fashion",
+      "date": "16:46",
+      "title": "",
+      "date_title": "30.06.2025 16:46:55 UTC+07:00",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600313",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600314",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages589.html"
+    },
+    {
+      "id": "message600315",
+      "from": "",
+      "text": "",
+      "date": "",
+      "title": "",
+      "source_file": "messages589.html"
     }
   ],
-  "context_start_index": 556917,
-  "context_end_index": 556948,
+  "context_start_index": 592345,
+  "context_end_index": 592376,
   "messages_before": 10,
   "messages_after": 20,
   "total_messages_in_context": 31
