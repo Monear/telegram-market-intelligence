@@ -71,15 +71,15 @@ Export Telegram chat as HTML:
 Telegram → Chat → ⋮ Menu → Export Chat History → HTML Format
 ```
 
-Place exported files in a directory (e.g., `downloaded_messages/`).
+Place exported files in `data/downloaded_messages/`.
 
 ### 2. Run Search Analysis
 
 ```bash
 # Search for specific terms (networking, vpn, tailscale, etc.)
-python3 search_networking.py
+python3 src/search_networking.py
 
-# Results saved to: networking_search_results/
+# Results saved to: data/networking_search_results/
 ```
 
 ### 3. Analyze with AI Agents
@@ -134,26 +134,40 @@ See `/examples/tailscale/` for a complete real-world example:
 
 ```
 .
-├── .claude/
+├── README.md                          ← This file
+├── LICENSE                            ← MIT License
+├── .gitignore
+│
+├── src/                               ← Python source code
+│   ├── search_networking.py           ← Search script (15+ networking terms)
+│   ├── search_tailscale.py            ← Tailscale-specific search
+│   ├── message_analyzer_lib.py        ← Python analysis library
+│   └── example_analysis.py            ← Usage examples & demos
+│
+├── docs/                              ← Documentation
+│   ├── quick-start.md                 ← Quick start guide
+│   └── agent-system.md                ← Agent system documentation
+│
+├── .claude/                           ← Claude Code agent configuration
 │   ├── agents/
 │   │   └── message-analyzer.md        ← Main orchestrator agent
 │   └── skills/
 │       ├── search-messages.md         ← Search & extract skill
-│       ├── sentiment-analysis.md      ← Sentiment skill
-│       ├── competitive-intel.md       ← Competitive analysis skill
+│       ├── sentiment-analysis.md      ← Sentiment analysis skill
+│       ├── competitive-intel.md       ← Competitive intelligence skill
 │       ├── gtm-insights.md            ← GTM strategy skill
 │       └── conversation-patterns.md   ← Pattern detection skill
 │
-├── examples/
+├── examples/                          ← Example analyses
 │   └── tailscale/                     ← Real Tailscale GTM analysis
 │       ├── README.md                  ← Full analysis writeup
 │       └── occurrence_*.json          ← Curated message examples
 │
-├── search_networking.py               ← Search script (15+ terms)
-├── search_tailscale.py                ← Tailscale-specific search
-├── message_analyzer_lib.py            ← Python analysis library
-├── example_analysis.py                ← Usage examples
-└── AGENT_SYSTEM_SUMMARY.md            ← Quick start guide
+└── data/                              ← Data directory (gitignored)
+    ├── downloaded_messages/           ← Place Telegram exports here
+    ├── networking_search_results/     ← Search results output
+    ├── tailscale_search_results/      ← Tailscale-specific results
+    └── analysis_report.json           ← Generated analysis reports
 ```
 
 ## Technical Highlights
@@ -321,8 +335,8 @@ This project demonstrates core skills from the AI GTM Engineer role:
 
 ## Documentation
 
-- [AGENT_SYSTEM_SUMMARY.md](AGENT_SYSTEM_SUMMARY.md) - Complete usage guide
-- [.claude/README.md](.claude/README.md) - Agent system documentation
+- [docs/quick-start.md](docs/quick-start.md) - Complete usage guide
+- [docs/agent-system.md](docs/agent-system.md) - Agent system documentation
 - [examples/tailscale/README.md](examples/tailscale/README.md) - Real GTM analysis example
 
 ## Requirements
@@ -338,14 +352,16 @@ This project demonstrates core skills from the AI GTM Engineer role:
 git clone https://github.com/yourusername/telegram_analyzer.git
 cd telegram_analyzer
 
-# No dependencies for search scripts (uses stdlib)
-# BeautifulSoup4 only if using message_analyzer_lib.py directly
+# Create data directory for your exports
+mkdir -p data/downloaded_messages
+
+# Place your Telegram HTML exports in data/downloaded_messages/
 
 # Run search
-python3 search_networking.py
+python3 src/search_networking.py
 
-# Analyze with agents
-# Use Claude Code to invoke @message-analyzer
+# Analyze with agents (in Claude Code)
+@message-analyzer analyze the search results
 ```
 
 ## License

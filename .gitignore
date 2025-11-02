@@ -1,26 +1,28 @@
-# Telegram message exports (user data - do not commit)
-downloaded_messages/
+# Data directory - contains user-specific data (not committed)
+data/downloaded_messages/
+data/networking_search_results/
+data/tailscale_search_results/
+data/*.json
 
-# Search results (keep examples/ folder for demos)
-networking_search_results/
-tailscale_search_results/
+# Keep data/ directory structure
+!data/
+!data/README.md
 
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
-
-# Analysis output (user-specific data)
-analysis_report.json
-
-# Stickers and media
-stickers/
+.pytest_cache/
 
 # System files
 .DS_Store
 *.swp
 *.swo
+
+# IDE
+.vscode/
+.idea/
 .claude-code/
 
-# Keep examples folder
+# Keep examples folder (curated data for demos)
 !examples/
